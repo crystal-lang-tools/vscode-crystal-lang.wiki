@@ -1,3 +1,27 @@
+## Common issues
+
+- On Windows the document must use `LF` instead of `CRLF` to detect symbols.
+
+- Linter and formatter are implemented using Node.js `child_process`, so performance could be affected.
+
+- `macros` can produce some unwanted behaviors.
+
+- ECR syntax doesn't have emmet support. You can use vscode `text.html` instead or enable emmet for `.ecr` in your `settings.json`:
+
+```json
+{
+  "emmet.syntaxProfiles": {
+    "ecr": "html"
+  }
+}
+```
+
+- In some big projects like [crystal compiler](https://github.com/crystal-lang) itself, the setting `"crystal-lang.problems" = "build"` could be very unresponsive, use `"crystal-lang.problems" = "syntax"` instead.
+
+- Scry server is experimental, some bug can appear.
+
+## Error messages
+
 Sometimes in some projects, this extension can fail, in that case you can check error and info messages.
 
 Errors and info messages are shown in developer tools:
@@ -31,23 +55,3 @@ The following images show crystal status bar messages:
 ![crystal tool context](https://i.imgur.com/xCUt9GJ.png)
 
 ![crystal tool implementations](https://i.imgur.com/7qImusH.png)
-
-## Common issues
-
-- Linter and formatter are implemented using Node.js `child_process`, so performance could be affected.
-
-- `macros` can produce some unwanted behaviors.
-
-- ECR syntax doesn't have emmet support. You can use vscode `text.html` instead or enable emmet for `.ecr` in your `settings.json`:
-
-```json
-{
-  "emmet.syntaxProfiles": {
-    "ecr": "html"
-  }
-}
-```
-
-- In some big projects like [crystal compiler](https://github.com/crystal-lang) itself, the setting `"crystal-lang.problems" = "build"` could be very unresponsive, use `"crystal-lang.problems" = "syntax"` instead.
-
-- Scry server is experimental, some bug can appear.
