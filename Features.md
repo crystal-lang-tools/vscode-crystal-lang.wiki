@@ -12,6 +12,8 @@ This extension has the following features:
 
 ## Syntax highlighting
 
+Syntax highlighting for Crystal, [ECR](https://crystal-lang.org/api/latest/ECR.html) and [Slang](https://github.com/jeromegn/slang)
+
 ![ecr](https://i.imgur.com/w9aBlIH.gif)
 
 ## Increment and decrements indentation
