@@ -1,5 +1,3 @@
-## Common issues
-
 - On Windows the document must use `LF` instead of `CRLF` to detect symbols.
 
 - Linter and formatter are implemented using Node.js `child_process`, so performance could be affected.
