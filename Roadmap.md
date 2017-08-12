@@ -1,0 +1,2 @@
+- Support macro diagnostics and debugging, see issue [#4](https://github.com/faustinoaq/vscode-crystal-lang/issues/4).
+- Full Support for Language Server Protocol, see [Scry](https://github.com/kofno/scry)
