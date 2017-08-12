@@ -12,8 +12,6 @@
 * [logLevel](#logLevel)
 * [compiler](#compiler)
 
-> On Windows the document must use `LF` instead of `CRLF` to detect symbols.
-
 ### problems
 
 `crystal-lang.problems` allow setting different error levels. By default, the problem finder just check syntax errors. The options are:
