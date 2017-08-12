@@ -18,6 +18,8 @@ Syntax highlighting for Crystal, [ECR](https://crystal-lang.org/api/latest/ECR.h
 
 ## Increment and decrements indentation
 
+Decrement `end` keyword on type is now avaliable in vscode [1.14](https://code.visualstudio.com/updates/v1_14#_auto-indent-on-type-move-lines-and-paste).
+
 ![identation](https://i.imgur.com/V15TxFb.gif)
 
 ## Snippets
