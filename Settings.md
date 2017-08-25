@@ -152,3 +152,11 @@ Allow to set a custom absolute path for Crystal compiler executable.
   "crystal-lang.compiler": "/usr/bin/crystal"
 }
 ```
+
+If you are using [crystal on bash on Windows](https://github.com/faustinoaq/crystal-windows-installer):
+
+```json
+{
+  "crystal-lang.compiler": "crystal.bat"
+}
+```
