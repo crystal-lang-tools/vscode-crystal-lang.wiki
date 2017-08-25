@@ -2,14 +2,14 @@
 
 
 * [problems](#problems)
-* [maxNumberOfProblems](#maxNumberOfProblems)
-* [mainFile](#mainFile)
-* [processesLimit](#processesLimit)
+* [maxNumberOfProblems](#maxnumberofproblems)
+* [mainFile](#mainfile)
+* [processesLimit](#processeslimit)
 * [implementations](#implementations)
 * [completion](#completion)
 * [hover](#hover)
 * [server](#server)
-* [logLevel](#logLevel)
+* [logLevel](#loglevel)
 * [compiler](#compiler)
 
 ### problems
