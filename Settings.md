@@ -137,19 +137,9 @@ Controls the amount of data logged by Scry server.
 
 > You can see logs in `scry.out` file.
 
-Levels avaliables:
-
 ```json
 {
-  "type": "string",
-  "default": "error",
-  "enum": [
-    "debug",
-    "info",
-    "warn",
-    "error",
-    "fatal"
-  ]
+  "crystal-lang.logLevel": "debug | info | warn | error | fatal"
 }
 ```
 
