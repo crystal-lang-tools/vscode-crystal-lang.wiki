@@ -30,7 +30,7 @@
 
 Problems are checked on open and on save.
 
-### poblemsLimit
+### maxNumberOfProblems
 
 `crystal-lang.maxNumberOfProblems` allow to limit the amount of problems that appears in problems view.
 
