@@ -178,3 +178,5 @@ So, you need to configure:
   "crystal-lang.compiler": "crystal.bat"
 }
 ```
+
+![win-vscode](https://i.imgur.com/RY7l1Nf.png)
