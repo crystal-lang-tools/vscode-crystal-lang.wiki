@@ -11,6 +11,7 @@
 * [server](#server)
 * [logLevel](#loglevel)
 * [compiler](#compiler)
+* [bashOnWindows](#bashonwindows)
 
 ### problems
 
@@ -157,6 +158,23 @@ If you are using [crystal on bash on Windows](https://github.com/faustinoaq/crys
 
 ```json
 {
+  "crystal-lang.compiler": "crystal.bat"
+}
+```
+
+### bashOnWindows
+
+Allow to enable Windows Subsystem Linux support.
+
+You need to install `crystal.bat` shortcut using [crystal-windows-installer](https://github.com/faustinoaq/crystal-windows-installer)
+
+Node.js backend doesn't detect `c:\> crystal` but `c:\>crystal.bat`
+
+So, you need to configure:
+
+```json
+{
+  "crystal-lang.bashOnWindows": true,
   "crystal-lang.compiler": "crystal.bat"
 }
 ```
