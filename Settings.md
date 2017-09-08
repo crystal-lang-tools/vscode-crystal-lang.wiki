@@ -168,7 +168,7 @@ Allow to enable Windows Subsystem Linux support.
 
 You need to install `crystal.bat` shortcut using [crystal-windows-installer](https://github.com/faustinoaq/crystal-windows-installer)
 
-Node.js backend doesn't detect `c:\> crystal` but `c:\>crystal.bat`
+Node.js backend doesn't detect `c:\> crystal` but `c:\> crystal.bat`
 
 So, you need to configure:
 
