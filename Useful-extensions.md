@@ -18,3 +18,17 @@ Recent version of VSCode (1.13.1) allow to extensions creators show symbols in t
 [Simple icons](https://marketplace.visualstudio.com/items?itemName=LaurentTreguier.vscode-simple-icons) theme has beautiful icons for Crystal and common languages.
 
 ![simple icons](https://i.imgur.com/oC3rzox.png)
+
+## Auto Comment
+
+[Auto Comment Blocks](https://marketplace.visualstudio.com/items?itemName=kevinkyang.auto-comment-blocks#review-details) is an excellent extension for autocompleting comments using `Shift+Enter`, all you need is install it and configure Crystal in  `settings.json`
+
+```json
+{
+  "auto-comment-blocks.hashStyleBlocks": [
+    "crystal"
+  ]
+}
+```
+
+![comments](https://i.imgur.com/mqWnXsq.gif)
