@@ -1,1 +1,1 @@
-[The Crystal Language](https://crystal-lang.org)
+[The Crystal Language](https://crystal-lang.org) | [Crystal Tools](https://github.com/crystal-lang-tools) | [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=faustinoaq.crystal-lang)
