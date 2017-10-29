@@ -185,5 +185,3 @@ By default value is `false` and `empty`.
   "crystal-lang.compiler": "crystal.bat"
 }
 ```
-
-![win-vscode](https://i.imgur.com/RY7l1Nf.png)
