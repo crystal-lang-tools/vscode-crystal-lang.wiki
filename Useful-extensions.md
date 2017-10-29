@@ -4,7 +4,7 @@ Some VSCode extensions useful for crystal development:
 
 [Code Outline](https://marketplace.visualstudio.com/items?itemName=patrys.vscode-code-outline) shows symbols in tree view.
 
-![symbols](https://i.imgur.com/4JDClj5.png)
+![symbols](https://i.imgur.com/0TEQ7lq.png)
 
 ## Native Debug
 
