@@ -4,7 +4,7 @@ Some known issues:
 
 - Macros can produce some unexpected behaviors, like showing errors in wrong place.
 
-- Slang and Embed Crystal have very basic support for highlighting and snippets.
+- [Slang](https://github.com/jeromegn/slang) and [Embed Crystal](https://crystal-lang.org/api/0.23.1/ECR.html) have very basic support for highlighting and snippets.
 
 - Detecting build errors on large projects requires huge amount of resources.
 
