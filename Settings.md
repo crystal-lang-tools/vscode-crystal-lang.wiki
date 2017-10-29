@@ -17,8 +17,6 @@
 
 `crystal-lang.problems` allow setting different error levels. By default, the problem finder just check syntax errors. The options are:
 
-![problem finder](https://i.imgur.com/ukl1jyg.gif)
-
 - **syntax**: check syntax and tokens (default).
 - **build**: check requires, objects and methods without code gen (resource heavy).
 - **none**: disable problem finder.
@@ -75,29 +73,27 @@ You can use this feature to peek or go to implementation of a method.
 
 This extension show implementations and definitions as same thing.
 
-![implementations](https://i.imgur.com/FDrEP7E.gif)
+```json
+{
+  "crystal-lang.implementations": true
+}
+```
 
 ### completion
 
-This setting ensure to enable instance method completion using crystal tool context.
+This provides instance method completion using crystal tool context.
 
 Suggestion of methods and subtypes while typing is not supported. You need to type `.` (dot) or `::` (colons) and then press `CTRL + SPACE` or `CMD + SPACE` to call method suggestion.
-
-![instance method completion](https://i.imgur.com/3Peiizd.gif)
 
 ![String methods](https://i.imgur.com/ZQZm9eU.png)
 
 Basic code completion for Top Level, Symbols and Snippets works even without crystal compiler.
 
-![subtypes completion](https://i.imgur.com/qC9UBzC.gif)
-
 ![File methods](https://i.imgur.com/THctqVu.png)
-
-You can totally disable completions in `settings.json`:
 
 ```json
 {
-  "crystal-lang.completion": false
+  "crystal-lang.completion": true
 }
 ```
 
@@ -107,7 +103,11 @@ Show symbols information on hover.
 
 This feature uses `crystal tool context` to get types.
 
-![hover](https://i.imgur.com/wvZyoMf.gif)
+```json
+{
+  "crystal-lang.hover": true
+}
+```
 
 ### server
 
@@ -151,14 +151,6 @@ Allow to set a custom absolute path for Crystal compiler executable.
 ```json
 {
   "crystal-lang.compiler": "/usr/bin/crystal"
-}
-```
-
-If you are using [crystal on bash on Windows](https://github.com/faustinoaq/crystal-windows-installer):
-
-```json
-{
-  "crystal-lang.compiler": "crystal.bat"
 }
 ```
 
