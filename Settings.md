@@ -35,6 +35,12 @@ Problems are checked on open and on save.
 
 The default value is 100.
 
+```json
+{
+  "crystal-lang.maxNumberOfProblems": 20
+}
+```
+
 ### mainFile
 
 `crystal-lang.mainFile` says to the compiler which file should analyze.
