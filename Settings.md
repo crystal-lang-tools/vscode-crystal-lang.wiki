@@ -170,9 +170,9 @@ You can see logs in `scry.out` files located on the OS temp directory.
 
 Allow to enable Windows Subsystem Linux support.
 
-You need to install `crystal.bat` shortcut using [crystal-windows-installer](https://github.com/faustinoaq/crystal-windows-installer)
+You need to install `crystal.bat` shortcut using [crystal-windows-installer](https://github.com/faustinoaq/crystal-windows-installer).
 
-Node.js backend doesn't detect `c:\> crystal` but `c:\> crystal.bat`
+Node.js backend doesn't detect `c:\> crystal` but `c:\> crystal.bat`.
 
 By default value is `false` and `empty`.
 
