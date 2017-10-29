@@ -67,6 +67,8 @@ Commonly crystal takes milliseconds to do something like formatting, but in some
 
 By default value is `3`.
 
+:hand: _requires reload_
+
 ```json
 {
   "crystal-lang.processesLimit": 5
@@ -129,24 +131,13 @@ By default value is `false`.
 
 ### server
 
-It's **Experimental** feature using Scry and Language Server Protocol.
+This provide support for Language Server Protocol using [Scry](https://github.com/kofno/scry).
 
-> Reload your editor after enable this feature
-
-[![Scry](https://i.imgur.com/ticTfT8.png)](https://github.com/kofno/scry)
-
-The following features are implemented:
-
-- Formatting
-- Live Diagnostics
-- GoTo Definition
-- Peek Definition
-
-> Scry server isn't distributed with this extension. You need to install it from [scry repo](https://github.com/kofno/scry)
+See [implemented features](http://langserver.org/).
 
 By default value is `empty`.
 
-:warning: _Unstable feature_
+:warning: _Unstable feature_, _requires reload_
 
 ```json
 {
@@ -172,6 +163,8 @@ You can see logs in `scry.out` files located on the OS temp directory.
 
 Allow to set a custom absolute path for Crystal compiler executable.
 
+:hand: _requires reload_
+
 ```json
 {
   "crystal-lang.compiler": "/usr/bin/crystal"
@@ -188,7 +181,7 @@ Node.js backend doesn't detect `c:\> crystal` but `c:\> crystal.bat`
 
 By default value is `false` and `empty`.
 
-:warning: _Unstable feature_
+:warning: _Unstable feature_, _requires reload_
 
 ```json
 {
