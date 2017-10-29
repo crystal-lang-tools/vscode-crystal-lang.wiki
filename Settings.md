@@ -1,4 +1,4 @@
-`crystal-lang` provides some useful settings you can change in `settings.json`:
+This extension provides some useful settings:
 
 
 * [problems](#problems)
@@ -15,25 +15,27 @@
 
 ### problems
 
-`crystal-lang.problems` allow setting different error levels. By default, the problem finder just check syntax errors. The options are:
+`crystal-lang.problems` allow setting different error levels.
 
-- **syntax**: check syntax and tokens (default).
-- **build**: check requires, objects and methods without code gen (resource heavy).
+- **syntax**: check syntax and token.
+- **build**: check requires, objects and methods.
 - **none**: disable problem finder.
+
+By default value is `syntax`.
 
 ```json
 {
-  "crystal-lang.problems": "syntax | build | none"
+  "crystal-lang.problems": "build"
 }
 ```
 
-Problems are checked on open and on save.
+Problems are checked `onOpen` and `onSave`.
 
 ### maxNumberOfProblems
 
-`crystal-lang.maxNumberOfProblems` allow to limit the amount of problems that appears in problems view.
+This allows to limit the amount of problems that appears in problems view.
 
-The default value is 100.
+By default value is 100.
 
 ```json
 {
@@ -45,11 +47,9 @@ The default value is 100.
 
 `crystal-lang.mainFile` says to the compiler which file should analyze.
 
-It is useful with `"crystal-lang.problems" = "build"` in projects where a main file do `require "./app/*"`
-
-Also is used by features like **implementations** and show **type on hover** to specify the tool scope.
-
 > You should use workspaceRoot to get absolute filepath.
+
+The default value is `empty`.
 
 ```json
 {
@@ -61,23 +61,27 @@ Also is used by features like **implementations** and show **type on hover** to 
 
 > Reload VSCode to apply this setting.
 
-This extension block the amout of crystal processes executing in parallel to reduce resources usage.
+This extension block the amount of crystal processes executing in parallel to reduce resources usage.
 
-Commonly crystal takes milliseconds to do something like formatting, but in some projects other features like implementations or completion can take a moment. To prevent using too many resources you can set the amount of processes with:
+Commonly crystal takes milliseconds to do something like formatting, but in some projects other features like implementations or completion can take a moment. To prevent using too many resources you can fix the amount of processes.
+
+By default value is `3`.
 
 ```json
 {
-  "crystal-lang.processesLimit": 3
+  "crystal-lang.processesLimit": 5
 }
 ```
-
-> By default, is 3. In my computer each crystal process uses almost 50 MB and less than 1 second.
 
 ### implementations
 
 You can use this feature to peek or go to implementation of a method.
 
 This extension show implementations and definitions as same thing.
+
+By default value is `false`.
+
+:warning: _Unstable feature_
 
 ```json
 {
@@ -89,13 +93,17 @@ This extension show implementations and definitions as same thing.
 
 This provides instance method completion using crystal tool context.
 
-Suggestion of methods and subtypes while typing is not supported. You need to type `.` (dot) or `::` (colons) and then press `CTRL + SPACE` or `CMD + SPACE` to call method suggestion.
+You have to press `CTRL + SPACE` or `CMD + SPACE` to call method suggestion.
 
 ![String methods](https://i.imgur.com/ZQZm9eU.png)
 
-Basic code completion for Top Level, Symbols and Snippets works even without crystal compiler.
+Basic code completion for top level, common symbols and snippets works without crystal compiler.
 
 ![File methods](https://i.imgur.com/THctqVu.png)
+
+By default value is `false`.
+
+:warning: _Unstable feature_
 
 ```json
 {
@@ -109,6 +117,10 @@ Show symbols information on hover.
 
 This feature uses `crystal tool context` to get types.
 
+By default value is `false`.
+
+:warning: _Unstable feature_
+
 ```json
 {
   "crystal-lang.hover": true
@@ -119,7 +131,7 @@ This feature uses `crystal tool context` to get types.
 
 It's **Experimental** feature using Scry and Language Server Protocol.
 
-> Reload your editor after enable this feature.
+> Reload your editor after enable this feature
 
 [![Scry](https://i.imgur.com/ticTfT8.png)](https://github.com/kofno/scry)
 
@@ -130,7 +142,11 @@ The following features are implemented:
 - GoTo Definition
 - Peek Definition
 
-> Scry server isn't distributed with this extension. You need to install it from [scry repo](https://github.com/kofno/scry) and configure on `settings.json`
+> Scry server isn't distributed with this extension. You need to install it from [scry repo](https://github.com/kofno/scry)
+
+By default value is `empty`.
+
+:warning: _Unstable feature_
 
 ```json
 {
@@ -142,7 +158,9 @@ The following features are implemented:
 
 Controls the amount of data logged by Scry server.
 
-> You can see logs in `scry.out` file.
+You can see logs in `scry.out` files located on the OS temp directory.
+
+:warning: _Unstable feature_
 
 ```json
 {
@@ -168,7 +186,9 @@ You need to install `crystal.bat` shortcut using [crystal-windows-installer](htt
 
 Node.js backend doesn't detect `c:\> crystal` but `c:\> crystal.bat`
 
-So, you need to configure:
+By default value is `false` and `empty`.
+
+:warning: _Unstable feature_
 
 ```json
 {
