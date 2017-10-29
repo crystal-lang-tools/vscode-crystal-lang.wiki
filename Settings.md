@@ -97,10 +97,6 @@ This provides instance method completion using crystal tool context.
 
 You have to press `CTRL + SPACE` or `CMD + SPACE` to call method suggestion.
 
-![String methods](https://i.imgur.com/ZQZm9eU.png)
-
-Basic code completion for top level, common symbols and snippets works without crystal compiler.
-
 ![File methods](https://i.imgur.com/THctqVu.png)
 
 By default value is `false`.
