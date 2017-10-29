@@ -13,7 +13,7 @@ This extension provides some useful settings:
 * [compiler](#compiler)
 * [bashOnWindows](#bashonwindows)
 
-### problems
+## problems
 
 `crystal-lang.problems` allow setting different error levels.
 
@@ -31,7 +31,7 @@ By default value is `syntax`.
 
 Problems are checked `onOpen` and `onSave`.
 
-### maxNumberOfProblems
+## maxNumberOfProblems
 
 This allows to limit the amount of problems that appears in problems view.
 
@@ -43,7 +43,7 @@ By default value is 100.
 }
 ```
 
-### mainFile
+## mainFile
 
 `crystal-lang.mainFile` says to the compiler which file should analyze.
 
@@ -57,7 +57,7 @@ The default value is `empty`.
 }
 ```
 
-### processesLimit
+## processesLimit
 
 > Reload VSCode to apply this setting.
 
@@ -75,7 +75,7 @@ By default value is `3`.
 }
 ```
 
-### implementations
+## implementations
 
 You can use this feature to peek or go to implementation of a method.
 
@@ -91,7 +91,7 @@ By default value is `false`.
 }
 ```
 
-### completion
+## completion
 
 This provides instance method completion using crystal tool context.
 
@@ -113,7 +113,7 @@ By default value is `false`.
 }
 ```
 
-### hover
+## hover
 
 Show symbols information on hover.
 
@@ -129,7 +129,7 @@ By default value is `false`.
 }
 ```
 
-### server
+## server
 
 This provide support for Language Server Protocol using [Scry](https://github.com/kofno/scry).
 
@@ -145,7 +145,7 @@ By default value is `empty`.
 }
 ```
 
-### logLevel
+## logLevel
 
 Controls the amount of data logged by Scry server.
 
@@ -159,7 +159,7 @@ You can see logs in `scry.out` files located on the OS temp directory.
 }
 ```
 
-### compiler
+## compiler
 
 Allow to set a custom absolute path for Crystal compiler executable.
 
@@ -171,7 +171,7 @@ Allow to set a custom absolute path for Crystal compiler executable.
 }
 ```
 
-### bashOnWindows
+## bashOnWindows
 
 Allow to enable Windows Subsystem Linux support.
 
