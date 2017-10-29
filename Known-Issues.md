@@ -12,7 +12,7 @@ Some known issues:
 
 ## Error messages
 
-> Some messages could be shown in developer tools
+> Some messages would be shown in developer tools
 
 A warning message appears when VSCode opens a `.cr` file and crystal compiler is not found.
 
