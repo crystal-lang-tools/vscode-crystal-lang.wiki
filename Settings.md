@@ -1,6 +1,6 @@
 This extension provides some useful settings:
 
-
+* [compiler](#compiler)
 * [problems](#problems)
 * [maxNumberOfProblems](#maxnumberofproblems)
 * [mainFile](#mainfile)
@@ -10,8 +10,19 @@ This extension provides some useful settings:
 * [hover](#hover)
 * [server](#server)
 * [logLevel](#loglevel)
-* [compiler](#compiler)
 * [bashOnWindows](#bashonwindows)
+
+## compiler
+
+Allow to set a custom absolute path for Crystal compiler executable.
+
+:hand: _requires reload_
+
+```json
+{
+  "crystal-lang.compiler": "/usr/bin/crystal"
+}
+```
 
 ## problems
 
@@ -152,18 +163,6 @@ You can see logs in `scry.out` files located on the OS temp directory.
 ```json
 {
   "crystal-lang.logLevel": "debug | info | warn | error | fatal"
-}
-```
-
-## compiler
-
-Allow to set a custom absolute path for Crystal compiler executable.
-
-:hand: _requires reload_
-
-```json
-{
-  "crystal-lang.compiler": "/usr/bin/crystal"
 }
 ```
 
