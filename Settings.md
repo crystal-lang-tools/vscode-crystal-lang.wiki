@@ -174,7 +174,7 @@ You need to install `crystal.bat` shortcut using [crystal-windows-installer](htt
 
 Node.js backend doesn't detect `c:\> crystal` but `c:\> crystal.bat`.
 
-By default value is `false` and `empty`.
+By default values are `false` and `empty`.
 
 :warning: _Unstable feature_, _requires reload_
 
