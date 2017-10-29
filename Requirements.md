@@ -1,5 +1,6 @@
-![install](https://i.imgur.com/5iWVs6Z.gif)
+For crystal development:
 
-You need [Crystal](https://github.com/crystal-lang) installed in your system to get compiler features like formatting, variables types on hover, implementations and diagnostics.
+1. Install [The Crystal Programming Language](https://crystal-lang.org/).
+2. Install the [VSCode extension](https://marketplace.visualstudio.com/items?itemName=faustinoaq.crystal-lang) for Crystal.
 
-Other features like syntax highlighting, symbol info on hover, symbol list, basic completion for top level methods and snippets work without Crystal compiler.
+![crystal extension](https://i.imgur.com/BKnZODO.png)
