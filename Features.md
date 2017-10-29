@@ -1,7 +1,7 @@
 This extension has the following features:
 
 * [Syntax highlighting](#syntax-highlighting)
-* [Increment and decrements indentation](#increment-and-decrements-indentation)
+* [Auto indentation](#auto-indentation)
 * [Snippets](#snippets)
 * [Formatting](#formatting)
 * [Problems finder](#problems-finder)
@@ -16,7 +16,7 @@ Syntax highlighting for Crystal, [ECR](https://crystal-lang.org/api/latest/ECR.h
 
 ![ecr](https://i.imgur.com/w9aBlIH.gif)
 
-## Increment and decrements indentation
+## Auto indentation
 
 Decrement `end` keyword on type is now avaliable in vscode [1.14](https://code.visualstudio.com/updates/v1_14#_auto-indent-on-type-move-lines-and-paste).
 
