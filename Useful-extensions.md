@@ -12,8 +12,7 @@ Some VSCode extensions useful for crystal development:
 
 > Remember to compile using `--debug` flag
 
-![debugging](https://i.imgur.com/39pBpoQ.png)
-
+![debugging](https://i.imgur.com/GsGT1h0.png)
 
 ## Simple icons theme
 
