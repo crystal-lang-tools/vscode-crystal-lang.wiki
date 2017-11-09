@@ -22,7 +22,7 @@ Some VSCode extensions useful for crystal development:
 
 ## Auto Comment Blocks
 
-[Auto Comment Blocks](https://marketplace.visualstudio.com/items?itemName=kevinkyang.auto-comment-blocks#review-details) provides auto comments block using `Shift+Enter`.
+[Auto Comment Blocks](https://marketplace.visualstudio.com/items?itemName=kevinkyang.auto-comment-blocks) provides auto comments block using `Shift+Enter`.
 
 ```json
 {
