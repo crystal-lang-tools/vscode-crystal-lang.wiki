@@ -31,3 +31,5 @@ Some VSCode extensions useful for crystal development:
   ]
 }
 ```
+
+![auto-comments](https://i.imgur.com/mqWnXsq.gif "Auto comments")
