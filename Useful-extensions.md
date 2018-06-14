@@ -48,4 +48,4 @@ VS Code on Windows may actually need the following settings:
 
 You can modify your Crystal-Command (_standard run_, _run --release_, ...) in settings (_"code-runner.executorMapByFileExtension"_ and/or _"code-runner.executorMap"_)
 
-Note: but be aware of type inference rules in your snippet, its morely useful for viewing correct output / text-generation of simple methods for example!
+**Note: be aware of _type inference rules_ in your snippet, its morely useful for viewing correct output / text-generation of simple methods for example!**
