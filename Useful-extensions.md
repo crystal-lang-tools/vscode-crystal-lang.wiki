@@ -38,13 +38,13 @@ Some VSCode extensions useful for crystal development:
 
 [Code Runner](https://marketplace.visualstudio.com/items?itemName=formulahendry.code-runner) runs selected code snippets per click or keyboard shortcut.
 
-![CodeRunner](https://i.imgur.com/fLDphKt.gif)
+![CodeRunner](https://i.imgur.com/8dZd1Uy.gif)
 
 VS Code on Windows may actually need the following settings:
-- _"terminal.integrated.shell.windows": "C:\\\Windows\\\System32\\\bash.exe"_ -> similar to your bash.exe
+- _"terminal.integrated.shell.windows": "C:\\\Windows\\\System32\\\bash.exe"_ -> _similar to your bash.exe_
 - _"code-runner.runInTerminal": true_
 
-(due to this you do not need to run it with "_crystal.bat_" instead of "_crystal_")
+(due to this you do not need to run it with "_crystal.bat_" instead of "_crystal_" for this tool)
 
 You can modify your Crystal-Command (_standard run_, _run --release_, ...) in settings (_"code-runner.executorMapByFileExtension"_ and/or _"code-runner.executorMap"_)
 
