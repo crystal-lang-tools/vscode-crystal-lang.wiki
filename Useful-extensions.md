@@ -1,6 +1,8 @@
 Some VSCode extensions useful for crystal development:
 
-## Code Outline
+## Code Outline - ⚠️ DEPRECATED
+
+Check out the (outline view)[https://code.visualstudio.com/updates/v1_24#_outline-view] in VS Code.
 
 [Code Outline](https://marketplace.visualstudio.com/items?itemName=patrys.vscode-code-outline) shows symbols in tree view.
 
