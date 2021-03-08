@@ -138,17 +138,17 @@ By default value is `false`.
 
 ## server
 
-This provide support for Language Server Protocol using [Scry](https://github.com/kofno/scry).
+This provide support for Language Server Protocol using [Crystalline](https://github.com/elbywan/crystalline) or [Scry](https://github.com/kofno/scry).
 
 See [implemented features](http://langserver.org/).
 
 By default value is `empty`.
 
-:warning: _Unstable feature_, _requires reload_
+:warning: _Unstable feature_, _requires reload
 
 ```json
 {
-  "crystal-lang.server": "/absolute/path/bin/scry"
+  "crystal-lang.server": "/absolute/path/bin/crystalline_or_scry"
 }
 ```
 
