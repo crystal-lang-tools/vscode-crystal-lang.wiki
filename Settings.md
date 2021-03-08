@@ -144,7 +144,7 @@ See [implemented features](http://langserver.org/).
 
 By default value is `empty`.
 
-:warning: _Unstable feature_, _requires reload
+:warning: _Unstable feature_, _requires reload_
 
 ```json
 {
