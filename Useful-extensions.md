@@ -1,12 +1,4 @@
-Some VSCode extensions useful for crystal development:
-
-## Code Outline - ⚠️ DEPRECATED
-
-Check out the [outline view](https://code.visualstudio.com/updates/v1_24#_outline-view) in VS Code.
-
-[Code Outline](https://marketplace.visualstudio.com/items?itemName=patrys.vscode-code-outline) shows symbols in tree view.
-
-![symbols](https://i.imgur.com/0TEQ7lq.png)
+Some VS Code extensions useful for Crystal development:
 
 ## Native Debug
 
@@ -16,11 +8,11 @@ Check out the [outline view](https://code.visualstudio.com/updates/v1_24#_outlin
 
 ![debugging](https://i.imgur.com/GsGT1h0.png)
 
-## Simple icons theme
+## Endwise
 
-[Simple icons theme](https://marketplace.visualstudio.com/items?itemName=LaurentTreguier.vscode-simple-icons) is a beautiful icon theme for programming tools and languages.
+[Endwise](https://marketplace.visualstudio.com/items?itemName=kaiwood.endwise) adds `end`s automatically to blocks as you type.
 
-![icons](https://i.imgur.com/Ef9kKax.png)
+![](https://github.com/kaiwood/vscode-endwise/blob/c846a9e0210a32c8d919aade048039aeb01a123a/images/endwise.gif)
 
 ## Auto Comment Blocks
 
